@@ -27,5 +27,3 @@ yarn-error.log*
 /test-results
 /playwright-report
 
-# Deploy secrets, read by .kamal/secrets
-/.env
